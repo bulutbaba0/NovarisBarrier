@@ -1,0 +1,8 @@
+name: NovarisBarrier
+version: 1.0.0
+main: live.mangoohost.novariscraft.barrier.NovarisBarrierPlugin
+api-version: '1.21'
+commands:
+  novarisbarrier:
+    description: NovarisBarrier ayarlarini yeniden yukler
+    permission: novarisbarrier.admin
