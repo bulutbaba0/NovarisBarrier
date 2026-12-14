@@ -1,0 +1,32 @@
+world: practice
+
+# Duvar sinir kutusu (3D alan)
+barrier:
+  min-x: 40.0
+  max-x: 41.0
+  min-y: -18.0
+  max-y: -10.0
+  min-z: -20.0
+  max-z: 0.0
+
+# Gecmeye calisan oyuncunun sinir disina itilecegi guvenli nokta
+pushback:
+  x: 38.5
+  y: -15.0
+  z: -10.0
+
+# Bu yetkiye sahip oyuncular bariyerden gecebilir (bos birakirsan herkes gecemez)
+bypass-permission: "novarisbarrier.bypass"
+
+# Mavi enerji parcacigi ayarlari (RGB 0-255)
+particles:
+  red: 0
+  green: 170
+  blue: 255
+  size: 1.4
+  step-y: 0.75
+  step-z: 0.75
+  view-distance: 28.0
+  interval-ticks: 4
+
+message: "&b&lNovaris &8» &cBu alana geçmek için gerekli koşulu sağlamıyorsun!"
